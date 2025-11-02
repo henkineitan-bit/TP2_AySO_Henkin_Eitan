@@ -1,0 +1,93 @@
+    1  ls -l
+    2  cd ..
+    3  ls -la
+    4  cd ..
+    5  ls -la
+    6  cd home/
+    7  cd vagrant/
+    8  clear
+    9  whoami
+   10  clear
+   11  sudo fdisk -l
+   12  sudo fdisk -l
+   13  sudo fdisk /dev/sdd
+   14  sudo fdisk -l
+   15  free -h
+   16  clear
+   17  free -h
+   18  sudo swapon /dev/sdd1
+   19  sudo fdisk -l
+   20  sudo swapon /dev/sdd1
+   21  sudo fdisk -l
+   22  sudo mkswap /dev/sdd1
+   23  sudo swapon /dev/sdd1
+   24  free -h
+   25  swapon -s
+   26  clear
+   27  sudo mkdisk /dev/sdc
+   28  sudo mkdir /dev/sdc
+   29  sudo mkdisk -l
+   30  sudo fdisk -l
+   31  sudo fdisk /dev/sdc
+   32  sudo fdisk -l
+   33  sudo wipefs -a /dev/sdd2
+   34  sudo wipefs -a /dev/sdd3
+   35  sudo wipefs -a /dev/sdd5
+   36  sudo wipefs -a /dev/sdd6
+   37  sudo wipefs -a /dev/sdc1
+   38  sudo wipefs -a /dev/sdc2
+   39  sudo pvcreate /dev/sdd2 
+   40  sudo pvcreate /dev/sdd3
+   41  sudo pvcreate /dev/sdd5
+   42  sudo pvcreate /dev/sdd6
+   43  sudo pvcreate /dev/sdc1
+   44  sudo pvcreate /dev/sdc2
+   45  sudo pvs
+   46  sudo vg_datos /dev/sdc1 /dev/sdd2
+   47  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   48  vgs
+   49  sudo vgs
+   50  sudo pvs
+   51  sudo vgcreate vg_web /dev/sdc2
+   52  sudo pvs
+   53  sudo lvcreate -L 1G vg_web -n lv_web1
+   54  sudo lvcreate -L 512M vg_web -n lv_web2
+   55  sudo lvcreate -L 512M vg_web -n lv_web3
+   56  sudo lvs
+   57  sudo pvs
+   58  sudo fdisk -l
+   59  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   60  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   61  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   62  ls -l
+   63  mkdir repogit
+   64  ls -l
+   65  cd repogit/
+   66  clear
+   67  cd ..
+   68  ls -l
+   69  ssh-keygen -t ed25519
+   70  ls -l
+   71  ls .la
+   72  ls -la
+   73  cd .ssh
+   74  ls -la
+   75  cat id_ed25519.pub
+   76  cd ..
+   77  sudo snap install tree
+   78  tree
+   79  clear
+   80  cd repogit/
+   81  git clone git@github.com:henkineitan-bit/TP2_AySO_Henkin_Eitan.git
+   82  ls -l
+   83  sudo pvs > pvs.txt
+   84  sudo vgs > vgs.txt
+   85  sudo lvs > lvs.txt 
+   86  history > historial_lvm.txt
+   87  git add .
+   88  ls -l
+   89  cd TP2_AySO_Henkin_Eitan/
+   90  sudo pvs > pvs.txt
+   91  sudo vgs > vgs.txt
+   92  sudo lvs > lvs.txt 
+   93  history > historial_lvm.txt
